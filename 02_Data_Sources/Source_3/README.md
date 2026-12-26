@@ -1,7 +1,3 @@
-# Data Sources
+# Source 3 — Pending
 
-Current source files:
-- `ecommerce_orders_source.csv`
-- `ecommerce_warehouse_model_and_analysis.xlsx`
-
-**Important:** These files overlap substantially and should not be claimed as two independent source systems. Add a genuinely independent third source in `Source_3/` and document its origin, fields, profiling, and integration.
+No independent third dataset has been added yet. Add a genuinely separate source here and document its origin, fields, profiling results, and how it is integrated into the warehouse. Do not copy the current orders CSV or its matching Excel workbook and count it as a separate source.
