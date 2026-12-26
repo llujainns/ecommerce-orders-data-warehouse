@@ -1,0 +1,61 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Customer_Segment,City,Country,Product_ID,Product_Name,Category,Brand,Sales_Channel,Payment_Method,Order_Status,Quantity,Unit_Price,Discount_Rate,Gross_Amount,Discount_Amount,Net_Sales,Unit_Cost,Total_Cost,Profit
+ORD-10007,2025-01-05,CUST-113,Fadi Abu-Zeid,Regular,Karak,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Mobile App,Cash on Delivery,Delivered,4,55.0,0.0,220.0,0.0,220.0,32.0,128.0,92.0
+ORD-10020,2025-01-05,CUST-103,Omar Hassan,Regular,Irbid,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Web Store,Wallet,Returned,1,24.0,0.0,24.0,0.0,24.0,14.0,14.0,10.0
+ORD-10026,2025-01-05,CUST-114,Reem Karadsheh,VIP,Amman,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Web Store,Card,Delivered,2,24.0,0.05,48.0,2.4,45.6,14.0,28.0,17.6
+ORD-10006,2025-01-11,CUST-108,Dina Haddad,Regular,Amman,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Mobile App,Cash on Delivery,Returned,3,42.0,0.0,126.0,0.0,126.0,24.0,72.0,54.0
+ORD-10014,2025-01-17,CUST-111,Yazan Jaradat,Regular,Salt,Jordan,PROD-203,Mechanical KeyBoard RGB,Accessories,KeyCraft,Web Store,Wallet,Delivered,4,65.0,0.05,260.0,13.0,247.0,38.0,152.0,95.0
+ORD-10019,2025-01-17,CUST-108,Dina Haddad,Regular,Amman,Jordan,PROD-204,UltraWide Monitor 27,Electronics,ViewMax,Web Store,Card,Delivered,4,240.0,0.05,960.0,48.0,912.0,175.0,700.0,212.0
+ORD-10021,2025-01-17,CUST-106,Nour Al-Din,VIP,Amman,Jordan,PROD-206,USB-C Hub 7-in-1,Accessories,ClickPro,Mobile App,Card,Returned,1,35.0,0.0,35.0,0.0,35.0,19.0,19.0,16.0
+ORD-10025,2025-01-17,CUST-112,Mona Farraj,New,Amman,Jordan,PROD-206,USB-C Hub 7-in-1,Accessories,ClickPro,Web Store,Wallet,Shipped,1,35.0,0.0,35.0,0.0,35.0,19.0,19.0,16.0
+ORD-10045,2025-01-23,CUST-115,Samir Tawfiq,New,Jerash,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Mobile App,Card,Shipped,1,55.0,0.05,55.0,2.75,52.25,32.0,32.0,20.25
+ORD-10054,2025-01-23,CUST-109,Tariq Smadi,New,Irbid,Jordan,PROD-203,Mechanical KeyBoard RGB,Accessories,KeyCraft,Web Store,Cash on Delivery,Delivered,1,65.0,0.0,65.0,0.0,65.0,38.0,38.0,27.0
+ORD-10013,2025-01-29,CUST-111,Yazan Jaradat,Regular,Salt,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Mobile App,Cash on Delivery,Delivered,4,110.0,0.1,440.0,44.0,396.0,72.0,288.0,108.0
+ORD-10022,2025-01-29,CUST-105,Zaid Nabil,New,Aqaba,Jordan,PROD-206,USB-C Hub 7-in-1,Accessories,ClickPro,Mobile App,Card,Delivered,1,35.0,0.1,35.0,3.5,31.5,19.0,19.0,12.5
+ORD-10027,2025-01-29,CUST-106,Nour Al-Din,VIP,Amman,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Web Store,Card,Returned,3,42.0,0.0,126.0,0.0,126.0,24.0,72.0,54.0
+ORD-10047,2025-01-29,CUST-114,Reem Karadsheh,VIP,Amman,Jordan,PROD-201,ProBook Laptop 15,Electronics,TechNova,Mobile App,Card,Delivered,2,550.0,0.0,1100.0,0.0,1100.0,410.0,820.0,280.0
+ORD-10002,2025-02-10,CUST-104,Lina Odeh,VIP,Amman,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Mobile App,Wallet,Cancelled,1,24.0,0.05,24.0,1.2,22.8,14.0,14.0,8.8
+ORD-10031,2025-02-10,CUST-101,Ahmad Mansour,VIP,Amman,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Web Store,Card,Shipped,2,110.0,0.0,220.0,0.0,220.0,72.0,144.0,76.0
+ORD-10041,2025-02-10,CUST-115,Samir Tawfiq,New,Jerash,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Web Store,Wallet,Delivered,1,55.0,0.1,55.0,5.5,49.5,32.0,32.0,17.5
+ORD-10049,2025-02-10,CUST-114,Reem Karadsheh,VIP,Amman,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Mobile App,Cash on Delivery,Returned,4,110.0,0.0,440.0,0.0,440.0,72.0,288.0,152.0
+ORD-10056,2025-02-10,CUST-105,Zaid Nabil,New,Aqaba,Jordan,PROD-205,Noise-Cancel Headset,Audio,SoundWave,Web Store,Cash on Delivery,Shipped,2,95.0,0.0,190.0,0.0,190.0,58.0,116.0,74.0
+ORD-10004,2025-02-16,CUST-115,Samir Tawfiq,New,Jerash,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Web Store,Cash on Delivery,Delivered,4,55.0,0.0,220.0,0.0,220.0,32.0,128.0,92.0
+ORD-10016,2025-02-16,CUST-105,Zaid Nabil,New,Aqaba,Jordan,PROD-204,UltraWide Monitor 27,Electronics,ViewMax,Web Store,Cash on Delivery,Returned,1,240.0,0.0,240.0,0.0,240.0,175.0,175.0,65.0
+ORD-10003,2025-02-22,CUST-113,Fadi Abu-Zeid,Regular,Karak,Jordan,PROD-204,UltraWide Monitor 27,Electronics,ViewMax,Mobile App,Wallet,Delivered,3,240.0,0.05,720.0,36.0,684.0,175.0,525.0,159.0
+ORD-10033,2025-02-22,CUST-110,Huda Qasem,VIP,Zarqa,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Mobile App,Wallet,Shipped,4,55.0,0.1,220.0,22.0,198.0,32.0,128.0,70.0
+ORD-10037,2025-02-28,CUST-109,Tariq Smadi,New,Irbid,Jordan,PROD-205,Noise-Cancel Headset,Audio,SoundWave,Web Store,Card,Delivered,1,95.0,0.1,95.0,9.5,85.5,58.0,58.0,27.5
+ORD-10052,2025-03-06,CUST-107,Rami Saleh,Regular,Madaba,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Web Store,Wallet,Shipped,1,110.0,0.0,110.0,0.0,110.0,72.0,72.0,38.0
+ORD-10005,2025-03-12,CUST-111,Yazan Jaradat,Regular,Salt,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Mobile App,Wallet,Delivered,1,24.0,0.0,24.0,0.0,24.0,14.0,14.0,10.0
+ORD-10015,2025-03-12,CUST-108,Dina Haddad,Regular,Amman,Jordan,PROD-201,ProBook Laptop 15,Electronics,TechNova,Web Store,Wallet,Delivered,2,550.0,0.0,1100.0,0.0,1100.0,410.0,820.0,280.0
+ORD-10039,2025-03-18,CUST-111,Yazan Jaradat,Regular,Salt,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Web Store,Card,Shipped,2,42.0,0.05,84.0,4.2,79.8,24.0,48.0,31.8
+ORD-10050,2025-03-18,CUST-103,Omar Hassan,Regular,Irbid,Jordan,PROD-203,Mechanical KeyBoard RGB,Accessories,KeyCraft,Web Store,Card,Delivered,1,65.0,0.0,65.0,0.0,65.0,38.0,38.0,27.0
+ORD-10055,2025-03-18,CUST-103,Omar Hassan,Regular,Irbid,Jordan,PROD-201,ProBook Laptop 15,Electronics,TechNova,Web Store,Wallet,Shipped,1,550.0,0.0,550.0,0.0,550.0,410.0,410.0,140.0
+ORD-10024,2025-03-24,CUST-108,Dina Haddad,Regular,Amman,Jordan,PROD-204,UltraWide Monitor 27,Electronics,ViewMax,Web Store,Wallet,Delivered,4,240.0,0.1,960.0,96.0,864.0,175.0,700.0,164.0
+ORD-10030,2025-03-24,CUST-105,Zaid Nabil,New,Aqaba,Jordan,PROD-204,UltraWide Monitor 27,Electronics,ViewMax,Web Store,Cash on Delivery,Shipped,4,240.0,0.1,960.0,96.0,864.0,175.0,700.0,164.0
+ORD-10023,2025-03-30,CUST-102,Sara Al-Khaled,Regular,Zarqa,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Web Store,Card,Delivered,2,42.0,0.0,84.0,0.0,84.0,24.0,48.0,36.0
+ORD-10034,2025-03-30,CUST-106,Nour Al-Din,VIP,Amman,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Mobile App,Card,Delivered,3,110.0,0.0,330.0,0.0,330.0,72.0,216.0,114.0
+ORD-10035,2025-03-30,CUST-113,Fadi Abu-Zeid,Regular,Karak,Jordan,PROD-205,Noise-Cancel Headset,Audio,SoundWave,Mobile App,Card,Delivered,1,95.0,0.1,95.0,9.5,85.5,58.0,58.0,27.5
+ORD-10051,2025-03-30,CUST-112,Mona Farraj,New,Amman,Jordan,PROD-201,ProBook Laptop 15,Electronics,TechNova,Mobile App,Cash on Delivery,Delivered,2,550.0,0.05,1100.0,55.0,1045.0,410.0,820.0,225.0
+ORD-10008,2025-04-05,CUST-105,Zaid Nabil,New,Aqaba,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Mobile App,Cash on Delivery,Cancelled,2,42.0,0.1,84.0,8.4,75.6,24.0,48.0,27.6
+ORD-10042,2025-04-11,CUST-110,Huda Qasem,VIP,Zarqa,Jordan,PROD-201,ProBook Laptop 15,Electronics,TechNova,Mobile App,Card,Delivered,2,550.0,0.0,1100.0,0.0,1100.0,410.0,820.0,280.0
+ORD-10040,2025-04-23,CUST-111,Yazan Jaradat,Regular,Salt,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Web Store,Wallet,Delivered,4,55.0,0.05,220.0,11.0,209.0,32.0,128.0,81.0
+ORD-10058,2025-04-23,CUST-107,Rami Saleh,Regular,Madaba,Jordan,PROD-207,Smart Fitness Watch,Wearables,PulseFit,Mobile App,Wallet,Delivered,1,130.0,0.0,130.0,0.0,130.0,82.0,82.0,48.0
+ORD-10043,2025-04-29,CUST-112,Mona Farraj,New,Amman,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Web Store,Wallet,Delivered,1,55.0,0.0,55.0,0.0,55.0,32.0,32.0,23.0
+ORD-10017,2025-05-11,CUST-104,Lina Odeh,VIP,Amman,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Web Store,Card,Cancelled,2,24.0,0.05,48.0,2.4,45.6,14.0,28.0,17.6
+ORD-10059,2025-05-11,CUST-105,Zaid Nabil,New,Aqaba,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Mobile App,Cash on Delivery,Delivered,1,42.0,0.1,42.0,4.2,37.8,24.0,24.0,13.8
+ORD-10009,2025-05-17,CUST-107,Rami Saleh,Regular,Madaba,Jordan,PROD-205,Noise-Cancel Headset,Audio,SoundWave,Mobile App,Cash on Delivery,Shipped,2,95.0,0.0,190.0,0.0,190.0,58.0,116.0,74.0
+ORD-10010,2025-05-17,CUST-110,Huda Qasem,VIP,Zarqa,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Mobile App,Cash on Delivery,Delivered,2,24.0,0.0,48.0,0.0,48.0,14.0,28.0,20.0
+ORD-10029,2025-05-17,CUST-112,Mona Farraj,New,Amman,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Mobile App,Card,Delivered,2,42.0,0.0,84.0,0.0,84.0,24.0,48.0,36.0
+ORD-10048,2025-05-17,CUST-115,Samir Tawfiq,New,Jerash,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Web Store,Wallet,Delivered,2,110.0,0.05,220.0,11.0,209.0,72.0,144.0,65.0
+ORD-10012,2025-05-23,CUST-107,Rami Saleh,Regular,Madaba,Jordan,PROD-207,Smart Fitness Watch,Wearables,PulseFit,Web Store,Wallet,Shipped,2,130.0,0.0,260.0,0.0,260.0,82.0,164.0,96.0
+ORD-10028,2025-06-04,CUST-102,Sara Al-Khaled,Regular,Zarqa,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Web Store,Cash on Delivery,Cancelled,1,24.0,0.1,24.0,2.4,21.6,14.0,14.0,7.6
+ORD-10036,2025-06-04,CUST-112,Mona Farraj,New,Amman,Jordan,PROD-202,Wireless Ergonomic Mouse,Accessories,ClickPro,Web Store,Card,Delivered,2,24.0,0.0,48.0,0.0,48.0,14.0,28.0,20.0
+ORD-10018,2025-06-10,CUST-108,Dina Haddad,Regular,Amman,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Mobile App,Cash on Delivery,Shipped,1,110.0,0.0,110.0,0.0,110.0,72.0,72.0,38.0
+ORD-10032,2025-06-10,CUST-112,Mona Farraj,New,Amman,Jordan,PROD-207,Smart Fitness Watch,Wearables,PulseFit,Mobile App,Cash on Delivery,Delivered,1,130.0,0.1,130.0,13.0,117.0,82.0,82.0,35.0
+ORD-10057,2025-06-10,CUST-103,Omar Hassan,Regular,Irbid,Jordan,PROD-210,Desk Lamp LED Smart,Home Office,LumiDesk,Mobile App,Cash on Delivery,Delivered,1,42.0,0.0,42.0,0.0,42.0,24.0,24.0,18.0
+ORD-10001,2025-06-16,CUST-107,Rami Saleh,Regular,Madaba,Jordan,PROD-207,Smart Fitness Watch,Wearables,PulseFit,Web Store,Card,Returned,1,130.0,0.0,130.0,0.0,130.0,82.0,82.0,48.0
+ORD-10038,2025-06-16,CUST-101,Ahmad Mansour,VIP,Amman,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Web Store,Cash on Delivery,Shipped,2,110.0,0.05,220.0,11.0,209.0,72.0,144.0,65.0
+ORD-10060,2025-06-16,CUST-109,Tariq Smadi,New,Irbid,Jordan,PROD-209,Webcam Full HD 1080p,Electronics,ViewMax,Web Store,Wallet,Returned,2,55.0,0.0,110.0,0.0,110.0,32.0,64.0,46.0
+ORD-10044,2025-06-22,CUST-112,Mona Farraj,New,Amman,Jordan,PROD-207,Smart Fitness Watch,Wearables,PulseFit,Mobile App,Card,Delivered,4,130.0,0.1,520.0,52.0,468.0,82.0,328.0,140.0
+ORD-10053,2025-06-22,CUST-104,Lina Odeh,VIP,Amman,Jordan,PROD-203,Mechanical KeyBoard RGB,Accessories,KeyCraft,Web Store,Cash on Delivery,Delivered,3,65.0,0.0,195.0,0.0,195.0,38.0,114.0,81.0
+ORD-10011,2025-06-28,CUST-103,Omar Hassan,Regular,Irbid,Jordan,PROD-204,UltraWide Monitor 27,Electronics,ViewMax,Web Store,Card,Returned,2,240.0,0.05,480.0,24.0,456.0,175.0,350.0,106.0
+ORD-10046,2025-06-28,CUST-114,Reem Karadsheh,VIP,Amman,Jordan,PROD-208,Portable SSD 1TB,Storage,DataVault,Web Store,Wallet,Delivered,1,110.0,0.05,110.0,5.5,104.5,72.0,72.0,32.5
