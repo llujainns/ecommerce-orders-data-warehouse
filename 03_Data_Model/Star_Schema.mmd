@@ -1,0 +1,14 @@
+flowchart TB
+    F["dw.fact_orders<br/>order_line_key (PK)<br/>order_id<br/>date_key (FK)<br/>customer_key (FK)<br/>product_key (FK)<br/>channel_key (FK)<br/>payment_key (FK)<br/>status_key (FK)<br/>quantity, net_sales, profit, costs"]
+    D1["dw.dim_customer<br/>customer_key (PK)<br/>customer_id"]
+    D2["dw.dim_product<br/>product_key (PK)<br/>product_id"]
+    D3["dw.dim_date<br/>date_key (PK)<br/>full_date"]
+    D4["dw.dim_sales_channel<br/>channel_key (PK)<br/>sales_channel"]
+    D5["dw.dim_payment_method<br/>payment_key (PK)<br/>payment_method"]
+    D6["dw.dim_order_status<br/>status_key (PK)<br/>order_status"]
+    D1 --> F
+    D2 --> F
+    D3 --> F
+    D4 --> F
+    D5 --> F
+    D6 --> F

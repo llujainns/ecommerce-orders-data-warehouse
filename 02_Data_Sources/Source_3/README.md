@@ -1,3 +1,13 @@
-# Source 3 — Pending
+# Independent Source 3 — Required Before Final Submission
 
-No independent third dataset has been added yet. Add a genuinely separate source here and document its origin, fields, profiling results, and how it is integrated into the warehouse. Do not copy the current orders CSV or its matching Excel workbook and count it as a separate source.
+This folder is deliberately marked pending. The currently available CSV and Excel workbook substantially overlap and must not be counted as independent sources.
+
+Add a third dataset only after confirming:
+- it is genuinely independent and has a documented publisher/source URL;
+- its license permits academic use and redistribution where applicable;
+- its fields and quality have been profiled;
+- a meaningful key or enrichment relationship to the warehouse exists;
+- the integration is implemented and demonstrated in PostgreSQL/Pentaho;
+- the report explains the source and its effect on the warehouse.
+
+Do not populate this folder with synthetic records and describe them as an external source.
