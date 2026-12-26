@@ -2,6 +2,5 @@
 
 - `ecommerce_etl.ktr`: source-to-staging load
 - `ecommerce_dimension_load.ktr`: dimension load
-- `ecommerce_fact_load.ktr` and `Fact_Load_Transformation.ktr`: fact-load candidates
-
-There are two fact-load transformation files. Keep both until the team verifies which one is the final, tested version; do not assume they are interchangeable.
+- `Fact_Load_Transformation.ktr`: fact load (used by the main job; truncates `dw.fact_orders` before loading, so it is safe to rerun)
+- `ecommerce_fact_load.ktr`: empty file with no steps; not used
