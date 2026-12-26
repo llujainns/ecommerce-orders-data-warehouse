@@ -21,9 +21,12 @@ flowchart TB
     D1 --> F
     D2 --> F
     D3 --> F
-    F --> D4
-    F --> D5
-    F --> D6
+    F ~~~ D4
+    D4 --> F
+    F ~~~ D5
+    D5 --> F
+    F ~~~ D6
+    D6 --> F
 
     classDef fact fill:#FCE8D5,stroke:#C2410C,stroke-width:3px,color:#7C2D12;
     classDef dimension fill:#DBEAFE,stroke:#2563EB,stroke-width:1.5px,color:#1E3A8A;
