@@ -74,7 +74,7 @@
   <shared_objects_file/>
   <entries>
     <entry>
-      <name>Start</name><description/><type>SPECIAL><attributes/><start>Y</start><dummy>N</dummy><repeat>N</repeat>
+      <name>Start</name><description/><type>SPECIAL</type><attributes/><start>Y</start><dummy>N</dummy><repeat>N</repeat>
       <schedulerType>0</schedulerType><intervalSeconds>0</intervalSeconds><intervalMinutes>60</intervalMinutes>
       <hour>12</hour><minutes>0</minutes><weekDay>1</weekDay><DayOfMonth>1</DayOfMonth>
       <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>208</xloc><yloc>144</yloc><attributes_kjc/>
