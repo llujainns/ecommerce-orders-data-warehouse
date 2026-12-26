@@ -1,5 +1,8 @@
 # Pentaho ETL
 
-Pentaho transformations are organized under `Transformations/`; orchestration jobs belong under `Jobs/`.
+- `Jobs/ecommerce_main_job.kjb`: the main job. It runs the three transformations below in order.
+- `Transformations/ecommerce_etl.ktr`: loads the source CSV into staging.
+- `Transformations/ecommerce_dimension_load.ktr`: loads the six dimension tables.
+- `Transformations/Fact_Load_Transformation.ktr`: empties and reloads `dw.fact_orders`.
 
-Current transformations include source-to-staging, dimension loading, and fact loading. No main `.kjb` orchestration job was present in the repository at the time of organization; add it when completed.
+The main job ran successfully on 2026-12-26. The files use local Windows paths, so update the paths before running the job on another computer. See `Jobs/README.md` for details.

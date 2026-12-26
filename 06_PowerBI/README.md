@@ -1,6 +1,5 @@
 # Power BI
 
-- `Project_Dashboard.pbix`: current Power BI report copied from the existing `Retail_Sales_Dashboard.pbix`.
-- `Dashboard_Preview.jpg`: existing dashboard image.
+- `Project_Dashboard.pbix`: one dashboard page with 21 visuals: 4 cards, 11 column charts, 1 pie chart and 5 slicers (country, year, month, category and sales channel).
 
-Open the PBIX in Power BI Desktop and save the final version here after adding the required slicers and final formatting.
+The report imports the seven `dw` tables from PostgreSQL. Open the file in Power BI Desktop. To refresh the data, point the connection to your own PostgreSQL server.

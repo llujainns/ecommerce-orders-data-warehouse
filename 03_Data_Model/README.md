@@ -9,4 +9,4 @@ Each dimension primary key is referenced by the corresponding foreign key in `dw
 
 ## Diagram
 
-The editable Mermaid diagram is stored in `Star_Schema.mmd`. GitHub can render Mermaid diagrams in Markdown files that embed the diagram, and the source can be previewed in a Mermaid-compatible editor.
+The diagram is in [`Star_Schema.md`](Star_Schema.md).

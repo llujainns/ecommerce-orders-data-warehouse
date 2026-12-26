@@ -22,7 +22,7 @@ A data warehouse project for e-commerce order and customer analytics using Postg
   Transformations/      .ktr files for staging, dimensions, and fact
   Jobs/                 Main orchestration .kjb
 05_PostgreSQL/          Schema and analytical SQL
-06_PowerBI/             Power BI report and preview
+06_PowerBI/             Power BI report
 07_Presentation/        Presentation materials
 ```
 
@@ -40,7 +40,7 @@ The Main Job was executed successfully on 2026-12-26. The PostgreSQL row counts 
 Power BI totals were checked against PostgreSQL: net sales 15,421.55, profit 4,432.55, 60 orders, and 123 units.
 
 ## Data-source scope
-This repository uses the supplied e-commerce orders data. The CSV and Excel workbook substantially overlap and are not claimed as two independent source systems. No third source is being added to this project.
+This repository uses the supplied e-commerce orders data. The CSV and the Excel workbook contain the same 60 orders, so they count as one data source in two formats. The ETL loads the CSV; the workbook is kept for reference.
 
 ## Tools
 PostgreSQL, pgAdmin 4, Pentaho Data Integration, Power BI Desktop, and GitHub.

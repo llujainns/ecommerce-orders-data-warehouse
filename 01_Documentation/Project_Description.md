@@ -25,4 +25,4 @@ The warehouse uses a star schema with `dw.fact_orders` at the center and six dim
 The successful local validation reported 60 fact rows, 60 distinct orders, zero missing customer keys, zero missing product keys, total net sales 15,421.55, and total profit 4,432.55.
 
 ## Data-source limitation
-The CSV and Excel workbook currently available in the repository overlap substantially. They should not be counted as independent source systems. A distinct third source and its integration evidence are still required if the course rubric requires three independent sources.
+The CSV and the Excel workbook contain the same 60 orders, so the project uses one data source in two formats. Adding a second independent source is future work.
