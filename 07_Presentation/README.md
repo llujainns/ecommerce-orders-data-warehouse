@@ -1,3 +1,4 @@
 # Presentation
 
-Add the final presentation as `Final_Presentation.pptx` after the report, dashboard findings, and team contributions have been finalized.
+- `Final_Presentation.pptx`: final project presentation (14 slides, with speaker notes).
+- `Presentation_Slides_DRAFT.md`: earlier outline, replaced by the final presentation.
